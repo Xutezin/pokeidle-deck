@@ -4,7 +4,7 @@
 
 # PokeIdle Deck Reborn
 
-**Até 4 contas do PokeIdle numa janela só, com indicação de hunt, troca automática e as lives que dão bônus.**
+**Até 4 contas do PokeIdle numa janela só, com as informações para decidir sua hunt e as lives que dão bônus.**
 
 [![Versão](imagens/selo-versao.svg)](https://github.com/Xutezin/pokeidle-deck/releases/latest)
 [![Downloads](imagens/selo-downloads.svg)](https://github.com/Xutezin/pokeidle-deck/releases)
@@ -19,16 +19,18 @@
 
 ---
 
-## ⚠️ As regras do jogo mudaram (27/12/2026)
+## ⚠️ As regras do jogo mudaram de novo (28/12/2026)
 
-A equipe fixou no chat (por fasi) que **hunt, troca de hunt e resgates de live continuam permitidos**, e que
-automações de **RMT, PvP, Torre e tudo que prejudique outros jogadores não são permitidas**. Por isso o PokeIdle Deck
-virou o **Reborn**. Quem já tem o app só precisa clicar em **"⬆ disponível"**: contas, logins e ajustes continuam.
+Os **Termos de Uso** agora dizem que um programa de fora pode **consultar**, mas não pode jogar, clicar, negociar nem
+mandar comandos por você. Na **1.1.0**, o que o app fazia na sua hunt saiu e é desligado sozinho ao atualizar: o
+próprio jogo faz, em **Automações**. Quem já tem o app só precisa clicar em **"⬆ disponível"**: contas, logins e
+ajustes continuam.
 
-**Pare de usar as versões antigas (0.x):** elas ainda têm funções de Mercado e Torre.
+**Pare de usar as versões anteriores à 1.1.0:** elas ainda jogam por você.
 
-> O aviso não fala do Passe, do Prey nem da reconexão, e os **Termos de Uso escritos ainda proíbem automação de fora**.
-> Não há garantia: use por sua conta e risco.
+> **Atenção:** as **lives** (assistir e resgatar bônus) e a **reconexão** (que clica em "Jogar aqui") continuam no app,
+> e os Termos escritos proíbem ações de fora. As lives seguem um aviso anterior da equipe no chat (27/12).
+> **Não há garantia: use por sua conta e risco.** Dá para desligar as duas em Ajustes.
 
 <div align="center">
 <img src="imagens/aviso.png" alt="O aviso que o app mostra ao abrir" width="900">
@@ -38,14 +40,20 @@ virou o **Reborn**. Quem já tem o app só precisa clicar em **"⬆ disponível"
 
 ## O que o app faz
 
-- **Até 4 contas**, cada uma com o próprio login, com tela dividida.
-- **Hunt:** indica a melhor por XP, ouro ou catch, com o risco. No modo Automático troca sozinho, passando pelo Centro.
-- **Lives:** assiste Twitch e Kick escondido e resgata os bônus.
-- **Passe do dia**, **Prey grátis** (nunca gasta Coins) e **reconexão** quando a conta cai.
-- **Dicas:** Dia Sazonal, nota do pokémon, Pokédex, Top Catch, PvP e avisos de drop e shiny.
+**Mostra, e você decide:**
+- **Hunt:** ranking por XP, ouro e catch, com o risco, além do top 10. Você troca com o seu clique.
+- **Top Catch** da semana, **PvP**, **Prey do dia**, **Avaliar** pokémon e **Pokédex**.
+- **RMT:** câmbio, preços, vendas e patrimônio (só consulta: não compra nem vende).
+- Dia Sazonal e avisos de drop e shiny.
 
-**Não faz:** Mercado/RMT, Torre, ações de PvP. Comprar pokebola e poção e vender ao NPC agora é no próprio jogo, em
-**Automações → Reposição** e **Auto Venda** (VIP).
+**Também faz:**
+- **Até 4 contas**, cada uma com o próprio login, com tela dividida.
+- **Lives:** assiste Twitch e Kick escondido e resgata os bônus.
+- **Reconexão** quando a conta cai.
+
+**Não faz mais:** trocar de hunt sozinho, ir ao Centro, coletar o Passe, roletar o Prey, comprar ou vender. No jogo, em
+**Automações**, estão Melhor hunt, Prey automática (**gasta Coins**) e Resgate do Passe (VIP), além de Poção, Revive e
+Voltar à hunt. Comprar pokebola e poção e vender ao NPC também é lá, em **Reposição** e **Auto Venda** (VIP).
 
 <div align="center">
 <img src="imagens/tela-principal.png" alt="O PokeIdle Deck Reborn (valores de exemplo)" width="900">
